@@ -1,1 +1,1 @@
-# Coding-Challenge-5
+# Coding-Challenge-5 This JavaScript project calculates employee base pay, overtime pay, taxes, and net pay using modular functions and displays payroll results in the console.
